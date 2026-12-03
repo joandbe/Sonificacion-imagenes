@@ -4,6 +4,12 @@
 
 Repositorio de sonificación visual e interacción sonora en tiempo real. Este proyecto consiste en una aplicación web interactiva que traduce la información cromática de archivos de imagen en síntesis musical mediante el análisis de píxeles y el procesamiento de la Web Audio API.
 
+## Demo
+
+[![Sonificador RGB en uso: imagen de prueba, sonificación y filtro](demo/demo.gif)](demo/demo.mp4)
+
+[Ver el video completo (MP4)](demo/demo.mp4)
+
 ---
 
 ## Características Principal del Proyecto
